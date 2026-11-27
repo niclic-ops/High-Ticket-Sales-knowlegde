@@ -132,6 +132,95 @@ Zahlung: „Link ausfüllen (10 Sekunden) → sag Bescheid, wenn's durch ist →
 - Opener sortieren täglich alle Gespräche: unqualifiziert (freundlich beenden, auf Buch/YouTube verweisen) oder „to-process“ für die Closer.
 - CRM-Tags (lead, qualified, offer presented, closed won/lost) verschieben Deals automatisch.
 
+### Beziehungs-Fragen des Openers
+Team-Größe? · Wie lange baust du schon? · Wie groß ist es aktuell? · Was liebst du am meisten daran? · Wie lange folgst du mir schon? · Womit kämpfst du gerade? · „Wollen wir kurz reingehen und schauen, ob ich helfen kann?“
+
+**Übergabe an den Closer erst, wenn:** qualifiziert + Beziehung aufgebaut + mindestens die „Spitze des Eisbergs“ vom Problem gefunden.
+
+Closer-Aufgaben zusätzlich: **einschränkende Überzeugungen hinterfragen** und **Einwände vor dem Angebot herausholen und vorwegnehmen**.
+
+### Buying Zone – alle 10 Umdeutungen
+**Zu hoffnungslos:**
+1. Schuld auf Strategie: „Nicht du kannst es nicht – dein Plan war nie auf Dauer gebaut.“
+2. Berg auf einen Schritt: „Vergiss die 12 Monate. Wenn du nur dieses eine Ding löst – wäre das leichter?“
+3. Hoffnung mit Beleg: „Hatte letzten Monat jemanden wie dich. Gleiche Story, ein Teil gelöst, alles lief wieder.“
+4. Scheitern als Daten: „Nichts war umsonst – jetzt wissen wir, was nicht klappt.“
+5. Sicherheit durch Partnerschaft: „Du musst nicht alles wissen. Überlass das mir. Du musst nur umsetzen.“
+
+**Zu selbstsicher:**
+1. Erst Kompetenz anerkennen: „Du hast Antrieb und Erfahrung. Die meisten kommen nicht so weit.“
+2. Lücke zeigen: „Wenn es läuft – was hält dich davon ab, schon bei X zu sein?“
+3. Unabhängigkeit als Grenze: „Wer alles selbst macht, baut nichts, was skaliert.“
+4. Kosten des Wartens: „Jeder Monat so = X € liegen gelassen.“
+5. Zusammenarbeit statt Korrektur: „Ich übernehme nicht – ich verstärke, was schon läuft.“
+
+### 9 Käufertypen – Kurzfassung mit Umdeutung
+| Typ | Erkennen | Vorgehen | Umdeutungs-Satz |
+|---|---|---|---|
+| Sprinter | „Wie schnell geht's los?“ | kurz, schnellster Weg | „Toll, dass du handelst – lass uns sicher sein, dass es die richtige Handlung ist.“ |
+| Skeptiker | „Klingt zu gut.“ | offen, ehrlich | „Gut so. Skepsis ist okay, bis sie zur Selbstsabotage wird.“ |
+| Analytiker | ROI, Ablauf, Vergleich | Zahlen, Fallstudien, Garantie | „Die rationalste Entscheidung ist, mit dem Grübeln aufzuhören.“ |
+| Träumer | „Ich will wieder Lust haben.“ | Zukunftsbild malen | „Es geht darum, jemand zu werden, der sich nicht zufriedengibt.“ |
+| Ängstlicher | „Was, wenn es nicht klappt?“ | Kosten des Nichtstuns | Angst vor Vergangenheit → Angst vor Zukunft ohne Lösung |
+| Absicherer | „Muss Partner fragen.“ | Referenzen, Belege | „Deine Leute schauen auf dich. Zögern oder führen?“ |
+| Status-Käufer | Konkurrenz, Vorreiter | Exklusivität | „Die Führenden warten nicht.“ |
+| Beziehungsmensch | fragt nach dir | Vertrauen, eigene Story | „Du kaufst Sicherheit für Momente, in denen du dir selbst nicht traust.“ |
+| Kommandeur | „Dräng mich nicht.“ | Wahlmöglichkeiten | „Ich sage dir nicht, was du tun sollst – ich zeige dir den klarsten Weg.“ |
+
+### Preisaufbau im Angebot
+- Premium (1:1): 6 Monate = 60 % des Jahrespreises, oder Jahrespreis
+- Gruppe: monatlich 20 % des Jahrespreises, 6 Monate = 80 %, oder Jahrespreis
+→ Längere Bindung = günstiger pro Monat. Plus: 3–4 Vorteile, die nur dieses Programm hat.
+
+### Einwand-Skripte komplett
+**„Muss mit Partner reden“**
+1. „Verstehe, wichtig, dass ihr euch einig seid.“
+2. „Abgesehen vom Okay – glaubst du, wir bringen dich zu X?“
+3. „Was wird seine Hauptsorge sein?“ · „Was passiert, wenn er Nein sagt?“
+4. Oft ist es der eigene Einwand. (Doc fordert hier heraus: „Brauchst du für jede Entscheidung Erlaubnis?“ → riskant, siehe Kritik.)
+
+**„Keine Zeit“**
+1. „Klingt nach viel auf dem Teller – genau deshalb machen Leute das.“
+2. „Abgesehen von der Zeit – glaubst du, das hilft?“
+3. Als Zeitsparer zeigen: „Kunden sparen typischerweise X Stunden. Willst du das?“
+
+**„Zu teuer“**
+1. „Verstehe. Ist Geld das Einzige, was dich abhält, oder gibt es noch was?“
+2. „Wenn Geld kein Thema wäre – würdest du starten?“
+3. Ja → „Würde es helfen, es in kleinere Raten aufzuteilen?“
+4. Nein → echte Sorge suchen: „Was ist teurer – das Problem behalten oder es lösen?“
+
+**„Falscher Zeitpunkt“**
+1. „Timing ist wichtig.“
+2. „Was genau lässt den Zeitpunkt falsch wirken?“
+3. „Was hat dich überhaupt dazu gebracht, Hilfe zu suchen? Meist geht es weniger um Timing als um Priorität – wie wichtig ist dir X?“
+
+**„Hab sowas schon probiert, hat nicht geholfen“**
+1. „Tut mir leid, dass es nicht geholfen hat.“
+2. „Was genau hat nicht funktioniert?“
+3. Fehlendes Teil finden: „Dir fehlte also ein klarer Plan. Wenn du den hättest – würdest du Ergebnisse erwarten?“
+4. Genau das als Kern des Angebots zeigen.
+
+**„Ich komme allein klar“**
+1. „Super, freut mich.“
+2. „Es geht nicht ums Jetzt, sondern ums Gewinnen. Wenn du eine Sache ändern könntest, um schneller voranzukommen – welche?“
+
+**„Muss nachdenken“**
+1. „Verstehe, du willst die beste Entscheidung treffen.“
+2. „Abgesehen davon – glaubst du, das bringt dich zu X?“
+3. „Was willst du durchdenken? Vielleicht kann ich direkt helfen.“
+4. Zurück zum Schmerz: „Wie lange denkst du schon darüber nach, das zu lösen? Was hat dich das bisher gekostet?“
+
+**„Kein Interesse“**
+„Verstehe, jetzt ist nicht der beste Zeitpunkt. Neugierig: Warum? Ist es der Preis? Der Plan? Ich? :-)“
+
+### Kleinkram
+- Spiegel-Floskeln im Ist-Zustand: „Verstehe … Wachstum muss nicht mehr Stunden heißen“, „Uh oh“, „Oh nein“.
+- Zurückzieh-Sätze: „Kann nur Leuten helfen, die auf mich zu schwimmen“, „Arbeite nur mit Machern“, „Melde dich, wenn du schneller vorankommen willst.“
+- Nachfassen Tag 6: Detektiv-Emoji, Meme, GIF, lustiges Foto.
+- Beispiel-Angebotsdokument verlinkt (bit.ly/theelitevip, nicht geöffnet).
+- Leitsatz des Docs: „Menschen kaufen von Menschen, denen sie vertrauen.“
+
 ### Platzhalter und Werbung
 - Viele Abschnitte sind leer („[Insert here]“): Logins, Gruppen-Calls, Zahlungslinks, Testimonials, Trainingsordner, Story-Checkliste → Vorlage zum Selbstbefüllen.
 - Schluss („The Brief“): „Man wird nicht durch Lesen gut, sondern durch Machen, Chats protokollieren und jedes Wort verfeinern.“
