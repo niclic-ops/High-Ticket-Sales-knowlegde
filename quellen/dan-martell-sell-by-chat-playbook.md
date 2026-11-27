@@ -71,6 +71,76 @@ Zwei Optionen (Premium 1:1 / Gruppe), Preis in Raten oder als Einmalzahlung, Erg
 - CRM-Stufen: Lead → Qualifiziert → Angebot gemacht → Gewonnen/Verloren
 - Tag 5: 100+ Gesprächseröffnungen live
 
+## Weitere Inhalte
+
+### Content-Teil (Anfang des Dokuments)
+- **Hook mit Schmerz:** Problem des Kunden besser beschreiben, als er es selbst kann – konkret und sichtbar, nicht offensichtlich.
+  - Zahnarzt: „Du lachst mit zusammengepressten Lippen … ein Foto-Tag und dein Selbstbewusstsein ist eine Woche weg.“
+  - Fitness: „Dein Hosenknopf hinterlässt einen roten Abdruck, der dich bis unter die Dusche verfolgt.“
+  - Marketing: „Du sitzt Stunden an einem Post, den nur deine Mutter liked.“
+  - Sales: „Deine DMs sehen voll aus … aber alle verschwinden nach ‚Was kostet das?‘“
+  - Hiring: „Du gibst eine Aufgabe ab und sie kommt zurück – und braucht doppelt deine Hilfe.“
+- Nicht „Was ich gemacht habe“, sondern „Wie dir das hilft“ – dann erst die eigene Story.
+- **„Information ist gratis, Umsetzung kostet“:** beste Inhalte kostenlos rausgeben.
+- **Formate:** Vorher/Nachher, 3–5 Tipps, Tagesablauf/Hinter den Kulissen, Trends, Story-Time, Mini-Tutorial (<30 s), Text über Video, Jump-Cut-Verwandlung, Sketch, Produkt-Vorstellung, „Podcast-Setup“. Notlösung: Walk & Talk.
+- **Pre-Validation:** 10 Creator zum eigenen Thema → TikTok nach „Beliebt“ sortieren → was in den letzten 4 Monaten viral ging → 50 Ideen sammeln → eigene Antworten, Hook-Struktur übernehmen, Inhalt nicht kopieren.
+- **Konstanz:** jeder Post = Los. 90-Tage-Verpflichtung, Format mit bestem Verhältnis Follower zu Views verdoppeln.
+
+### Kontakte finden und vorprüfen
+- Jede Benachrichtigung soll ein Gespräch werden: neue Follower, Story-Views, Kommentare, Likes, Nachrichten, Erwähnungen.
+- Vorprüfung: aktiver Account? Business-Link, LinkedIn, Google-Treffer, „Entrepreneur“ in der Bio? Schon Kunde / auf anderem Kanal in Kontakt?
+- Regel: ganzes Gespräch lesen, nie wiederholen.
+
+### Qualifizieren
+- **5-Sterne-Interessent (Dean Jackson):** 1. redet bereitwillig, 2. freundlich, 3. weiß was er will, 4. weiß bis wann (Priorität), 5. will Hilfe.
+- Frage an dich selbst: „Wenn dein Leben davon abhinge, jemandem ein Ergebnis zu liefern – welche 2–3 Kriterien würdest du wählen?“
+- Qualifiziert bei 3 Punkten: klare Lücke Ist→Ziel, passt zum Wunschkunden, Dringlichkeit.
+- Kriterien in einfache Fragen umbauen – soll sich wie Gespräch anfühlen, nicht wie Verhör.
+- **Wenn kein Problem auftaucht:** typische Probleme der Zielgruppe benennen (Symptome, häufigste Probleme, überbewertetes Thema, eigenes früheres Problem, etwas, das der Markt nicht zugeben will, Folgeproblem).
+  Vorlage: „Ich sehe bei vielen [Zielgruppe] gerade [X, Y, Z]. Kennst du das?“
+- **Gesprächs-Tipps:** Oft braucht es mehrere Fragen bis zum Problem. Fragen, die gut funktionieren, notieren. Beim aktuellen Thema bleiben und unauffällig führen.
+- Gespräche am besten an einem Tag durchziehen – Zeit tötet Schwung.
+
+### Lösung andeuten (vor dem Angebot)
+- „Genau das ist mein Thema.“ · „Das mache ich mit Kunden auf höchstem Niveau.“ · „Arbeitest du mit einem Coach?“ · „Willst du Hilfe bei X?“
+- Dazu kurze Belege aus eigenen Kundenergebnissen (im Doc: Eigenangaben wie „Churn −32 %, Conversions ×9“, „600 Mio. $ für Kunden“ – nicht geprüft).
+
+### Angebot einleiten
+Kurze Nachrichten direkt hintereinander: neues Programm → wöchentliche Calls/Playbooks/Support → Beschleunigung + Verantwortung → kleine Gruppe → „Interessiert?“ → „Hier sind 2 Optionen“ → Ergebnis + Zeitraum + Geld-zurück → „Sag Bescheid, ob du dabei bist oder Fragen hast.“
+Zahlung: „Link ausfüllen (10 Sekunden) → sag Bescheid, wenn's durch ist → ich warte.“
+
+### Nach dem Kauf
+- Glückwunsch, Entscheidung bestätigen.
+- „Wie fühlst du dich? Nervös? Aufgeregt? Bereit?“ → **Antwort abwarten**.
+- Dann: Termin der wöchentlichen Calls, App + Onboarding-Checkliste, Community, „Wenn du dranbleibst, sorge ich dafür, dass du nicht scheiterst.“
+
+### Haltung bei Einwänden (5 „Secrets“)
+1. Stell dir eine lange Schlange Interessenten vor → du rennst nicht hinterher, du führst. Keine falsche Knappheit nötig.
+2. Du konkurrierst nicht mit anderen Anbietern, sondern mit Nichtstun → zeig, was Stillstand kostet.
+3. Gib ihm nie das Gefühl, falsch zu liegen, weil er zögert – sonst verteidigt er sein Ego statt zu entscheiden.
+4. Ein Einwand zeigt Interesse. „Muss nachdenken“ heißt oft: „Ich will, habe aber Angst, falsch zu wählen.“ → Angst benennen, normal machen.
+5. Einwände nicht beantworten, sondern umdeuten. Beispiel: „Zu teuer“ → „Verstehe. Die meisten merken später, dass es teurer ist, das Problem nicht zu lösen.“
+
+### Team und System
+- **5-Tage-Einarbeitung:**
+  - Tag 1: Programm, Werte, Tools, Zielkunden, Rolle Opener, erfolgreiche Chats ansehen
+  - Tag 2: Tonfall, Verkaufs- und Einwandtechniken, CRM (GoHighLevel), interne Kommunikation
+  - Tag 3: gewonnene/verlorene Chats auswerten, Einwände, Abschlusstechniken, Rollenspiel
+  - Tag 4: Nachfass-Skripte, „Lücke vergrößern“, Einwände vorwegnehmen
+  - Tag 5: live mit 100+ Gesprächseröffnungen, Wochenreview mit Manager
+- Pflicht: täglicher Fortschrittsbericht. Manager prüfen wöchentlich („inspect what you expect“).
+- Opener sortieren täglich alle Gespräche: unqualifiziert (freundlich beenden, auf Buch/YouTube verweisen) oder „to-process“ für die Closer.
+- CRM-Tags (lead, qualified, offer presented, closed won/lost) verschieben Deals automatisch.
+
+### Platzhalter und Werbung
+- Viele Abschnitte sind leer („[Insert here]“): Logins, Gruppen-Calls, Zahlungslinks, Testimonials, Trainingsordner, Story-Checkliste → Vorlage zum Selbstbefüllen.
+- Schluss („The Brief“): „Man wird nicht durch Lesen gut, sondern durch Machen, Chats protokollieren und jedes Wort verfeinern.“
+- P.S.: Werbung für Winly (DM-CRM), hellofrank.ai (KI-CFO), buddypro.ai (KI-Klon), socialsweep.ai.
+
+### Was davon für mich als Closer relevant ist
+- Sofort: Schmerz konkret beschreiben, Vorlage „kein Problem gefunden“, Haltung bei Einwänden, Nach-dem-Kauf-Ablauf.
+- Später: Content-Teil und Team-System – erst wichtig, wenn ich selbst Kunden über Social Media gewinne.
+
 ## Kritik
 | Punkt | Einordnung |
 |---|---|
